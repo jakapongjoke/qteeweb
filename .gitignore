@@ -1,0 +1,45 @@
+# Dependencies
+node_modules
+rag
+.kilocode
+.cline
+chroma_db
+.ai
+spec
+# Build outputs
+.next
+out
+build
+dist
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and editor files
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs
+
+# Cache
+.cache
+temp
+
+# Coverage
+coverage
+
+# Prisma
+prisma/*.db
+prisma/*.db-journal
+
+# Public assets (optional - uncomment if needed)
+# public

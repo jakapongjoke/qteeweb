@@ -1,0 +1,7 @@
+---
+description: 
+alwaysApply: true
+---
+
+If code does not use tRPC where required:
+ - REJECT and rewrite using tRPC

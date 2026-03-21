@@ -1,0 +1,16 @@
+.cline
+.ai
+.kilocode
+node_modules
+.next
+dist
+build
+coverage
+
+*.log
+*.lock
+
+.env
+.env.local
+.env.*
+AGENTS.md

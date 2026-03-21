@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "zed-config",
+  "owner": "wcygan",
+  "repo": "dotfiles",
+  "path": ".claude/skills/zed-config",
+  "branch": "main",
+  "sha": "7415f5423aeaa715a4650c99b0e3550e06c801a7",
+  "source": "manual"
+}

@@ -1,0 +1,46 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String    @id @default(cuid())
+  name          String
+  email         String    @unique
+  passwordHash  String
+  role          String    @default("user")
+  subscriptionStatus String @default("free")
+  stripeCustomerId String?
+  consentGiven  Boolean   @default(false)
+  consentVersion String?
+  consentAt     DateTime?
+  consentIp     String?
+  consentUserAgent String?
+  emailVerified DateTime?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+model ConsentLog {
+  id            String    @id @default(cuid())
+  userId        String
+  consentType   String
+  version       String
+  accepted      Boolean
+  ipAddress     String?
+  userAgent     String?
+  createdAt     DateTime  @default(now())
+}
+
+model EmailVerificationToken {
+  id            String    @id @default(cuid())
+  userId        String
+  tokenHash     String    @unique
+  expiresAt     DateTime
+  usedAt        DateTime?
+  createdAt     DateTime  @default(now())
+}

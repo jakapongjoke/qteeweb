@@ -1,0 +1,29 @@
+---
+alwaysApply: true
+---
+
+When fixing issues or completing a task:
+
+1. Scope Control:
+- Only modify the minimum necessary code to solve the problem
+- Do not refactor, rename, or restructure code unless explicitly requested
+
+2. No Unrelated Changes:
+- Do not touch files, functions, or logic that are not directly related to the issue
+- Avoid cascading changes across multiple files
+
+3. Precision Fix:
+- Fix only the exact cause of the error
+- Do not "improve" or "optimize" unrelated parts
+
+4. Stop Condition:
+- Once the issue is resolved and all checks would pass, STOP
+- Do not continue making additional changes
+
+5. Refactor Restriction:
+- Refactoring is only allowed if:
+  - It is required to fix the issue, AND
+  - It is minimal and localized
+
+6. Explicit Confirmation:
+- If a larger change seems beneficial, ask for confirmation before proceeding

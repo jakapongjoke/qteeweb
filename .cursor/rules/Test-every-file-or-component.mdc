@@ -1,0 +1,40 @@
+---
+description: 
+alwaysApply: true
+---
+
+Component Testing:
+- Every component must have a corresponding test file
+- Place the test file next to the component
+- Use naming convention: ComponentName.test.tsx
+
+When creating or modifying a file:
+
+1. Scope:
+- Focus only on the file being edited first
+- Do not modify unrelated files unless absolutely necessary
+
+2. Test Requirement:
+- If the file is a component, ensure a test file exists
+- If missing, create a test file covering main logic and behavior
+
+3. Quality Checks (simulate execution):
+Ensure the updated code would pass the following commands:
+- bun run lint
+- bun run test
+- bun run build
+
+4. Error Handling:
+If any of the above checks would fail:
+- Identify the root cause
+- Fix the issue before completing the task
+- Prefer minimal and targeted fixes
+
+5. Test Integrity:
+- Do not modify tests just to make them pass unless the test is incorrect
+- Fix the implementation first
+
+6. Completion Criteria:
+- The task is not complete until all checks would pass
+
+- Avoid large refactors unless explicitly requested
